@@ -56,5 +56,3 @@ GBDT-F2 的置换重要性中，随机打乱 `lag_1` 后 MAE 平均增加 41.05�
 - RQ1：`src/team15_taxi/eda.py` 与 `deliverables/02_eda/`。
 - RQ2—RQ5：`src/team15_taxi/evaluation.py`、`src/team15_taxi/experiments.py` 与 `deliverables/03_models/`—`05_evaluation/`。
 - 完整逐项运行证据：`deliverables/07_appendix/Team15_2024_Analysis_Results.zip`。
-
-**团队核稿提示：**这里是可复算的结果初稿；成员仍需核对题目、引用与 APA 格式并共同完成最终论文。课程要求的 AI 辅助说明和成员确认由团队依据实际情况完成，不在此文档中代替填写。
